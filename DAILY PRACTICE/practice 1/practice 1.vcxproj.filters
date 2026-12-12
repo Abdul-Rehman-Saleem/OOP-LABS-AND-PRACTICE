@@ -15,7 +15,10 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="practice 1.cpp">
+    <ClCompile Include="INHERITENCE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="single inheritence.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
