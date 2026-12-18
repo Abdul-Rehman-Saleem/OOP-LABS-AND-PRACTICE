@@ -4,8 +4,13 @@ template<class atype>
 int find(atype* array, atype value, int size)
 {
 	for (int i = 0;i < size;i++)
+	{
 		if (array[i] == value)
+		{
 			return i;
+		}
+		
+	}
 	return -1;
 }
 
@@ -19,8 +24,8 @@ double dubArr[] = { 1.0, 3.0, 5.0, 9.0, 11.0, 13.0 };
 double db = 4.0;
 int main()
 {
-	cout << "\n 5 in chrArray : index = " << find(chArr, ch, 5);
-	cout << "\n 2 in intArray : index = " << find(intArr, intV, 5);
+	cout << "\n 5 in chrArray : index = " << find(chArr, ch, 6);
+	cout << "\n 6 in intArray : index = " << find(intArr, intV, 6);
 	cout << "\n11 in lonArray : index = " << find(lonArr, lo, 6);
 	cout << "\n 4 in dubArray : index = " << find(dubArr, db, 6);
 	cout << endl;
